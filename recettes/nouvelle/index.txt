@@ -1,0 +1,41 @@
+1:"$Sreact.fragment"
+2:"/mon-atelier/_next/static/chunks/3l_-l7bz6r930.js"
+3:"/mon-atelier/_next/static/chunks/3x6uedfn6xhde.js"
+4:I[35120,["$2","$3"],"Coquille"]
+5:I[39756,["$2","$3"],"default"]
+6:"/mon-atelier/_next/static/chunks/0qo5r9nt-ekrz.js"
+7:I[58298,["$2","$3","$6"],"default"]
+8:I[37457,["$2","$3"],"default"]
+9:I[16232,["$2","$3"],"Page"]
+a:I[16232,["$2","$3"],"EtatVide"]
+b:I[16232,["$2","$3"],"LienBouton"]
+10:I[47257,["$2","$3"],"ClientPageRoot"]
+11:"/mon-atelier/_next/static/chunks/0ptlol1h0ekmt.js"
+12:"/mon-atelier/_next/static/chunks/455eup_lt9v4h.js"
+13:"/mon-atelier/_next/static/chunks/3xx8y9afnf3_1.js"
+14:"/mon-atelier/_next/static/chunks/01xihqzjpiudd.js"
+15:"/mon-atelier/_next/static/chunks/1uewiupzk7dnu.js"
+16:"/mon-atelier/_next/static/chunks/0r2ef8luk-l80.js"
+17:I[70289,["$2","$3","$11","$12","$13","$14","$15","$16"],"default"]
+1a:I[97367,["$2","$3"],"OutletBoundary"]
+1b:"$Sreact.suspense"
+1d:"ViewportBoundary"
+1e:I[97367,["$2","$3"],"$1d"]
+20:"MetadataBoundary"
+21:I[97367,["$2","$3"],"$20"]
+23:I[68027,["$2","$3"],"default",1]
+:HL["/mon-atelier/_next/static/chunks/03kgmpdkcmch-.css","style"]
+:HL["/mon-atelier/_next/static/media/4f1208595d1bf7cb-s.p.12300bye02fof.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/mon-atelier/_next/static/media/b190af36c9e7f718-s.p.1t1ox7t-8xjh-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+d:X
+f:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L10",null,{"Component":"$17","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@18","$@19"]}}],[["$","script","script-0",{"src":"/mon-atelier/_next/static/chunks/0ptlol1h0ekmt.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/mon-atelier/_next/static/chunks/455eup_lt9v4h.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/mon-atelier/_next/static/chunks/3xx8y9afnf3_1.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/mon-atelier/_next/static/chunks/01xihqzjpiudd.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/mon-atelier/_next/static/chunks/1uewiupzk7dnu.js","async":true,"nonce":"$undefined"}],["$","script","script-5",{"src":"/mon-atelier/_next/static/chunks/0r2ef8luk-l80.js","async":true,"nonce":"$undefined"}]],["$","$L1a",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]]}],"p":false,"v":null}}]]
+e:[["children",{"s":"nouvelle","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$d"},"c":"$Qf"}]]
+c:[["children",{"s":"recettes","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$d"},"c":"$Qe"}]]
+0:{"P":null,"c":["","recettes","nouvelle",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/mon-atelier/_next/static/chunks/03kgmpdkcmch-.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/mon-atelier/_next/static/chunks/3l_-l7bz6r930.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/mon-atelier/_next/static/chunks/3x6uedfn6xhde.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"fr","className":"jgJzcW_variable HQD3yG_variable","style":{"--ivoire":"#FBF6EC","--papier":"#FFFDF8","--creme":"#F3EADB","--cacao":"#3A2618","--cacao-doux":"#6B5445","--abricot":"#F4B183","--abricot-clair":"#FCE6D4","--abricot-fonce":"#E99B66","--or":"#C8A04A","--or-profond":"#85640F","--griotte":"#A3302A","--pistache":"#4F6B45"},"children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$7","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/mon-atelier/_next/static/chunks/0qo5r9nt-ekrz.js","async":true,"nonce":"$undefined"}]],"template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L9",null,{"className":"pt-6","children":["$","$La",null,{"illustration":"rouleau","titre":"Cette page n’existe pas","texte":"Le lien est peut-être ancien, ou il manque un morceau de l’adresse.","children":["$","$Lb",null,{"href":"/","children":"Revenir à l’accueil"}]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]]}],"p":false,"v":null},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1e",null,{"children":"$L1f"}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":"$L22"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$23",[["$","link","0",{"rel":"stylesheet","href":"/mon-atelier/_next/static/chunks/03kgmpdkcmch-.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"xWPUDlKG5I79lqruu6Py1"}
+d:C
+18:{}
+19:"$f:0:1:d:r:props:children:0:props:serverProvidedParams:params"
+1f:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#FBF6EC"}]]
+24:I[27201,["$2","$3"],"IconMark"]
+1c:null
+22:[["$","title","0",{"children":"Mon Atelier"}],["$","meta","1",{"name":"description","content":"Adapte tes recettes à ton moule, organise ta préparation et note ce que tu changes au prochain essai"}],["$","meta","2",{"name":"application-name","content":"Mon Atelier"}],["$","link","3",{"rel":"manifest","href":"/mon-atelier/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","4",{"name":"robots","content":"noindex, nofollow"}],["$","meta","5",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","6",{"name":"apple-mobile-web-app-title","content":"Mon Atelier"}],["$","meta","7",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","8",{"rel":"icon","href":"/mon-atelier/icones/icone-192.png","sizes":"192x192","type":"image/png"}],["$","link","9",{"rel":"icon","href":"/mon-atelier/icones/icone-512.png","sizes":"512x512","type":"image/png"}],["$","link","10",{"rel":"apple-touch-icon","href":"/mon-atelier/icones/apple-touch-icon.png"}],["$","$L24","11",{}]]

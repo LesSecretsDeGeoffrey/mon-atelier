@@ -1,0 +1,58 @@
+/* Service worker de Mon Atelier. Fichier généré par scripts/apres-build.mjs : ne pas modifier à la main. */
+const RESERVE = "mon-atelier-892390980439";
+const BASE = "/mon-atelier";
+const FICHIERS = ["/mon-atelier/404.html","/mon-atelier/404/","/mon-atelier/__next.__PAGE__.txt","/mon-atelier/__next._tree.txt","/mon-atelier/_next/static/chunks/01gyt41pmzjfj.js","/mon-atelier/_next/static/chunks/01xihqzjpiudd.js","/mon-atelier/_next/static/chunks/03kgmpdkcmch-.css","/mon-atelier/_next/static/chunks/0_xp0j_-dhuco.js","/mon-atelier/_next/static/chunks/0_zwg20n3_3is.js","/mon-atelier/_next/static/chunks/0a-1uor3-k5q3.js","/mon-atelier/_next/static/chunks/0cz1d0mv5g_q7.js","/mon-atelier/_next/static/chunks/0ddmkmnz63zzh.js","/mon-atelier/_next/static/chunks/0hba537m318sf.js","/mon-atelier/_next/static/chunks/0im-dr5vri8lj.js","/mon-atelier/_next/static/chunks/0lavcztpt5prq.js","/mon-atelier/_next/static/chunks/0ptlol1h0ekmt.js","/mon-atelier/_next/static/chunks/0pz-g-wysh377.js","/mon-atelier/_next/static/chunks/0qo5r9nt-ekrz.js","/mon-atelier/_next/static/chunks/0r2ef8luk-l80.js","/mon-atelier/_next/static/chunks/0sqmmykb9q_x-.js","/mon-atelier/_next/static/chunks/1-f97mcdi2s9u.js","/mon-atelier/_next/static/chunks/12zzghlqdi8c5.js","/mon-atelier/_next/static/chunks/191mw0vg5nfph.js","/mon-atelier/_next/static/chunks/1b146ga3z1ru5.js","/mon-atelier/_next/static/chunks/1dbgly6gtk71i.js","/mon-atelier/_next/static/chunks/1dq3t9h15edlk.js","/mon-atelier/_next/static/chunks/1hp20qha60l2o.js","/mon-atelier/_next/static/chunks/1p5d9_xr0bmx3.js","/mon-atelier/_next/static/chunks/1uewiupzk7dnu.js","/mon-atelier/_next/static/chunks/1vk3lu1fub-3p.js","/mon-atelier/_next/static/chunks/1w998bag4a2ul.js","/mon-atelier/_next/static/chunks/1xg4_7eq3tz4y.js","/mon-atelier/_next/static/chunks/20dyo0q3r4sn8.js","/mon-atelier/_next/static/chunks/29ea2khgxm2ve.js","/mon-atelier/_next/static/chunks/2jyhys-4i6ra5.js","/mon-atelier/_next/static/chunks/2mq-pu4_mzyzw.js","/mon-atelier/_next/static/chunks/344xvgi9ix4eg.js","/mon-atelier/_next/static/chunks/35fagfujvok1w.js","/mon-atelier/_next/static/chunks/36lw9q3-czkk2.js","/mon-atelier/_next/static/chunks/37tc9ej1gz665.js","/mon-atelier/_next/static/chunks/38t4gedbcp5r6.js","/mon-atelier/_next/static/chunks/3b2e2hlmp0878.js","/mon-atelier/_next/static/chunks/3l_-l7bz6r930.js","/mon-atelier/_next/static/chunks/3u89ye9bd_2zn.js","/mon-atelier/_next/static/chunks/3woxgy695mbaf.js","/mon-atelier/_next/static/chunks/3wp-003levzt2.js","/mon-atelier/_next/static/chunks/3x122cz1-o12q.js","/mon-atelier/_next/static/chunks/3x6uedfn6xhde.js","/mon-atelier/_next/static/chunks/3xx8y9afnf3_1.js","/mon-atelier/_next/static/chunks/455eup_lt9v4h.js","/mon-atelier/_next/static/chunks/turbopack-3twjv8o92iyo7.js","/mon-atelier/_next/static/media/2a3e44265d7f5de2-s.1x91zzl1cuowk.woff2","/mon-atelier/_next/static/media/4f1208595d1bf7cb-s.p.12300bye02fof.woff2","/mon-atelier/_next/static/media/af7bfb24486e7423-s.1b5h0gcs36ie3.woff2","/mon-atelier/_next/static/media/b0bfe03d521e24f4-s.1_4-gb67e4cdj.woff2","/mon-atelier/_next/static/media/b190af36c9e7f718-s.p.1t1ox7t-8xjh-.woff2","/mon-atelier/_next/static/media/favicon.117ezoe8m31dk.ico","/mon-atelier/_next/static/xWPUDlKG5I79lqruu6Py1/_buildManifest.js","/mon-atelier/_next/static/xWPUDlKG5I79lqruu6Py1/_clientMiddlewareManifest.js","/mon-atelier/_next/static/xWPUDlKG5I79lqruu6Py1/_ssgManifest.js","/mon-atelier/_not-found/__next._not-found.__PAGE__.txt","/mon-atelier/_not-found/__next._tree.txt","/mon-atelier/_not-found/","/mon-atelier/_not-found/index.txt","/mon-atelier/dessert/__next._tree.txt","/mon-atelier/dessert/__next.dessert.__PAGE__.txt","/mon-atelier/dessert/bilan/__next._tree.txt","/mon-atelier/dessert/bilan/__next.dessert.bilan.__PAGE__.txt","/mon-atelier/dessert/bilan/","/mon-atelier/dessert/bilan/index.txt","/mon-atelier/dessert/comprendre/__next._tree.txt","/mon-atelier/dessert/comprendre/__next.dessert.comprendre.__PAGE__.txt","/mon-atelier/dessert/comprendre/","/mon-atelier/dessert/comprendre/index.txt","/mon-atelier/dessert/courses/__next._tree.txt","/mon-atelier/dessert/courses/__next.dessert.courses.__PAGE__.txt","/mon-atelier/dessert/courses/","/mon-atelier/dessert/courses/index.txt","/mon-atelier/dessert/cout/__next._tree.txt","/mon-atelier/dessert/cout/__next.dessert.cout.__PAGE__.txt","/mon-atelier/dessert/cout/","/mon-atelier/dessert/cout/index.txt","/mon-atelier/dessert/cuisine/__next._tree.txt","/mon-atelier/dessert/cuisine/__next.dessert.cuisine.__PAGE__.txt","/mon-atelier/dessert/cuisine/","/mon-atelier/dessert/cuisine/index.txt","/mon-atelier/dessert/","/mon-atelier/dessert/index.txt","/mon-atelier/dessert/planning/__next._tree.txt","/mon-atelier/dessert/planning/__next.dessert.planning.__PAGE__.txt","/mon-atelier/dessert/planning/","/mon-atelier/dessert/planning/index.txt","/mon-atelier/dessert/quantites/__next._tree.txt","/mon-atelier/dessert/quantites/__next.dessert.quantites.__PAGE__.txt","/mon-atelier/dessert/quantites/","/mon-atelier/dessert/quantites/index.txt","/mon-atelier/favicon.ico","/mon-atelier/formateur/__next._tree.txt","/mon-atelier/formateur/__next.formateur.__PAGE__.txt","/mon-atelier/formateur/","/mon-atelier/formateur/index.txt","/mon-atelier/icones/apple-touch-icon.png","/mon-atelier/icones/icone-192.png","/mon-atelier/icones/icone-512.png","/mon-atelier/icones/icone-masquable-512.png","/mon-atelier/","/mon-atelier/index.txt","/mon-atelier/manifest.webmanifest","/mon-atelier/outils/__next._tree.txt","/mon-atelier/outils/__next.outils.__PAGE__.txt","/mon-atelier/outils/echelle/__next._tree.txt","/mon-atelier/outils/echelle/__next.outils.echelle.__PAGE__.txt","/mon-atelier/outils/echelle/","/mon-atelier/outils/echelle/index.txt","/mon-atelier/outils/ganache/__next._tree.txt","/mon-atelier/outils/ganache/__next.outils.ganache.__PAGE__.txt","/mon-atelier/outils/ganache/","/mon-atelier/outils/ganache/index.txt","/mon-atelier/outils/gelatine/__next._tree.txt","/mon-atelier/outils/gelatine/__next.outils.gelatine.__PAGE__.txt","/mon-atelier/outils/gelatine/","/mon-atelier/outils/gelatine/index.txt","/mon-atelier/outils/","/mon-atelier/outils/index.txt","/mon-atelier/outils/moule/__next._tree.txt","/mon-atelier/outils/moule/__next.outils.moule.__PAGE__.txt","/mon-atelier/outils/moule/","/mon-atelier/outils/moule/index.txt","/mon-atelier/planning/__next._tree.txt","/mon-atelier/planning/__next.planning.__PAGE__.txt","/mon-atelier/planning/","/mon-atelier/planning/index.txt","/mon-atelier/progression/__next._tree.txt","/mon-atelier/progression/__next.progression.__PAGE__.txt","/mon-atelier/progression/","/mon-atelier/progression/index.txt","/mon-atelier/r/buche-framboise-sesame-noir/__next._tree.txt","/mon-atelier/r/buche-framboise-sesame-noir/__next.r.$d$slug.__PAGE__.txt","/mon-atelier/r/buche-framboise-sesame-noir/","/mon-atelier/r/buche-framboise-sesame-noir/index.txt","/mon-atelier/r/buche-tropiques-passion-mangue-coco/__next._tree.txt","/mon-atelier/r/buche-tropiques-passion-mangue-coco/__next.r.$d$slug.__PAGE__.txt","/mon-atelier/r/buche-tropiques-passion-mangue-coco/","/mon-atelier/r/buche-tropiques-passion-mangue-coco/index.txt","/mon-atelier/r/buche-vanille-dulcey-pecan/__next._tree.txt","/mon-atelier/r/buche-vanille-dulcey-pecan/__next.r.$d$slug.__PAGE__.txt","/mon-atelier/r/buche-vanille-dulcey-pecan/","/mon-atelier/r/buche-vanille-dulcey-pecan/index.txt","/mon-atelier/r/charlotte-framboise-pistache/__next._tree.txt","/mon-atelier/r/charlotte-framboise-pistache/__next.r.$d$slug.__PAGE__.txt","/mon-atelier/r/charlotte-framboise-pistache/","/mon-atelier/r/charlotte-framboise-pistache/index.txt","/mon-atelier/r/ganache-chocolat-noir-65/__next._tree.txt","/mon-atelier/r/ganache-chocolat-noir-65/__next.r.$d$slug.__PAGE__.txt","/mon-atelier/r/ganache-chocolat-noir-65/","/mon-atelier/r/ganache-chocolat-noir-65/index.txt","/mon-atelier/r/macarons-meringue-italienne/__next._tree.txt","/mon-atelier/r/macarons-meringue-italienne/__next.r.$d$slug.__PAGE__.txt","/mon-atelier/r/macarons-meringue-italienne/","/mon-atelier/r/macarons-meringue-italienne/index.txt","/mon-atelier/r/madeleines/__next._tree.txt","/mon-atelier/r/madeleines/__next.r.$d$slug.__PAGE__.txt","/mon-atelier/r/madeleines/","/mon-atelier/r/madeleines/index.txt","/mon-atelier/r/paris-brest/__next._tree.txt","/mon-atelier/r/paris-brest/__next.r.$d$slug.__PAGE__.txt","/mon-atelier/r/paris-brest/","/mon-atelier/r/paris-brest/index.txt","/mon-atelier/r/pate-sucree-amande/__next._tree.txt","/mon-atelier/r/pate-sucree-amande/__next.r.$d$slug.__PAGE__.txt","/mon-atelier/r/pate-sucree-amande/","/mon-atelier/r/pate-sucree-amande/index.txt","/mon-atelier/r/pate-sucree/__next._tree.txt","/mon-atelier/r/pate-sucree/__next.r.$d$slug.__PAGE__.txt","/mon-atelier/r/pate-sucree/","/mon-atelier/r/pate-sucree/index.txt","/mon-atelier/r/tartelette-3-citrons/__next._tree.txt","/mon-atelier/r/tartelette-3-citrons/__next.r.$d$slug.__PAGE__.txt","/mon-atelier/r/tartelette-3-citrons/","/mon-atelier/r/tartelette-3-citrons/index.txt","/mon-atelier/recettes/__next._tree.txt","/mon-atelier/recettes/__next.recettes.__PAGE__.txt","/mon-atelier/recettes/fiche/__next._tree.txt","/mon-atelier/recettes/fiche/__next.recettes.fiche.__PAGE__.txt","/mon-atelier/recettes/fiche/","/mon-atelier/recettes/fiche/index.txt","/mon-atelier/recettes/","/mon-atelier/recettes/index.txt","/mon-atelier/recettes/modifier/__next._tree.txt","/mon-atelier/recettes/modifier/__next.recettes.modifier.__PAGE__.txt","/mon-atelier/recettes/modifier/","/mon-atelier/recettes/modifier/index.txt","/mon-atelier/recettes/nouvelle/__next._tree.txt","/mon-atelier/recettes/nouvelle/__next.recettes.nouvelle.__PAGE__.txt","/mon-atelier/recettes/nouvelle/","/mon-atelier/recettes/nouvelle/index.txt","/mon-atelier/reglages/__next._tree.txt","/mon-atelier/reglages/__next.reglages.__PAGE__.txt","/mon-atelier/reglages/","/mon-atelier/reglages/index.txt"];
+
+self.addEventListener("install", (evenement) => {
+  evenement.waitUntil(
+    caches
+      .open(RESERVE)
+      .then((reserve) => Promise.all(FICHIERS.map((adresse) => reserve.add(new Request(adresse, { cache: "reload" })))))
+      .then(() => self.skipWaiting()),
+  );
+});
+
+self.addEventListener("activate", (evenement) => {
+  evenement.waitUntil(
+    caches
+      .keys()
+      .then((noms) => Promise.all(noms.filter((n) => n.startsWith("mon-atelier-") && n !== RESERVE).map((n) => caches.delete(n))))
+      .then(() => self.clients.claim()),
+  );
+});
+
+/** Une page : « /dessert/?id=… » se sert avec « /dessert/ ». */
+function adressePage(url) {
+  return url.pathname.endsWith("/") ? url.pathname : url.pathname + "/";
+}
+
+async function page(requete, url) {
+  const reserve = await caches.open(RESERVE);
+  try {
+    const delai = new Promise((_, rejeter) => setTimeout(() => rejeter(new Error("trop long")), 4000));
+    const reponse = await Promise.race([fetch(requete), delai]);
+    if (reponse.ok) return reponse;
+    throw new Error("réponse en erreur");
+  } catch {
+    return (await reserve.match(adressePage(url))) || (await reserve.match(url.pathname)) || (await reserve.match(BASE + "/")) || Response.error();
+  }
+}
+
+async function fichier(requete) {
+  const reserve = await caches.open(RESERVE);
+  const garde = await reserve.match(requete, { ignoreSearch: true });
+  if (garde) return garde;
+  try {
+    return await fetch(requete);
+  } catch {
+    return Response.error();
+  }
+}
+
+self.addEventListener("fetch", (evenement) => {
+  const requete = evenement.request;
+  if (requete.method !== "GET") return;
+  const url = new URL(requete.url);
+  if (url.origin !== self.location.origin) return;
+  evenement.respondWith(requete.mode === "navigate" ? page(requete, url) : fichier(requete));
+});
