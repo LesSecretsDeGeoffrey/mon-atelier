@@ -1,7 +1,7 @@
-:HL["/mon-atelier/_next/static/chunks/127athqritptt.css","style"]
+:HL["/mon-atelier/_next/static/chunks/0idkxltkand84.css","style"]
 :HL["/mon-atelier/_next/static/media/4f1208595d1bf7cb-s.p.12300bye02fof.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/mon-atelier/_next/static/media/b190af36c9e7f718-s.p.1t1ox7t-8xjh-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"paris-brest","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"r","h":262240,"c":"$Q2"}]]
-0:{"b":"cMDpQ2LgOXbQ2M_8qgqC_","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"gti9F4VUT1pknaKI_cA_c","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
