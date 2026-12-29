@@ -3,4 +3,4 @@
 :HL["/mon-atelier/_next/static/media/b190af36c9e7f718-s.p.1t1ox7t-8xjh-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"rates","h":96,"c":"$Q2"}]]
-0:{"b":"S0pZjr6aa5HY4C9zSq15Q","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"vu82-CM7XxZA7xv40x3z2","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
